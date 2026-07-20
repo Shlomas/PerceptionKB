@@ -1,0 +1,32 @@
+{
+  "workspacePath": "workspace",
+  "defaultRepositoryPath": ".",
+  "profilesPath": "profiles",
+  "selectedProfile": "default",
+  "subagent": {
+    "enabled": true,
+    "runtime": "ollama",
+    "serveCommand": ["ollama", "serve"],
+    "apiBaseUrl": "http://127.0.0.1:11434",
+    "model": "qwen3.5:4b",
+    "think": false,
+    "startupTimeoutSeconds": 180,
+    "requestTimeoutSeconds": 300,
+    "options": {
+      "temperature": 0.2
+    }
+  },
+  "llm": {
+    "provider": "google",
+    "apiBaseUrl": "https://generativelanguage.googleapis.com/v1beta",
+    "defaultModel": "gemini-3.5-flash",
+    "models": [
+      {
+        "id": "gemini-3.5-flash",
+        "displayName": "Gemini 3.5 Flash",
+        "provider": "google"
+      }
+    ],
+    "apiKey": ""
+  }
+}

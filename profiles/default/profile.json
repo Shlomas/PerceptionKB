@@ -1,0 +1,39 @@
+{
+  "id": "default",
+  "displayName": "Default knowledge profile",
+  "version": 3,
+  "categories": [
+    { "id": "facts", "displayName": "Facts & claims", "color": "#2468A2", "height": 24 },
+    { "id": "evidence", "displayName": "Evidence", "color": "#27866B", "height": 48 },
+    { "id": "strategy", "displayName": "Strategy decisions", "color": "#8E5B9F", "height": 72 },
+    { "id": "logic", "displayName": "Logic & workflow", "color": "#C17A16", "height": 96 },
+    { "id": "questions", "displayName": "Open questions", "color": "#B84F4F", "height": 120 },
+    { "id": "filesystem", "displayName": "Filesystem", "color": "#16879A", "height": 144 },
+    { "id": "codeStructure", "displayName": "Code structure", "color": "#5454B3", "height": 168 },
+    { "id": "behaviorFlow", "displayName": "Behavior flow", "color": "#167D75", "height": 192 },
+    { "id": "dataState", "displayName": "Data & state", "color": "#9A6818", "height": 216 },
+    { "id": "assurance", "displayName": "Assurance", "color": "#B23A6F", "height": 240 }
+  ],
+  "relations": [
+    { "id": "supports", "displayName": "Supports", "directed": true, "color": "#27866B" },
+    { "id": "contradicts", "displayName": "Contradicts", "directed": true, "color": "#B84F4F" },
+    { "id": "derived_from", "displayName": "Derived from", "directed": true, "color": "#65758B" },
+    { "id": "depends_on", "displayName": "Depends on", "directed": true, "color": "#B87821" },
+    { "id": "implements", "displayName": "Implements", "directed": true, "color": "#7759A6" },
+    { "id": "related_to", "displayName": "Related to", "directed": false, "color": "#73808C" },
+    { "id": "contains", "displayName": "Contains", "directed": true, "color": "#16879A" },
+    { "id": "defines", "displayName": "Defines", "directed": true, "color": "#5454B3" },
+    { "id": "starts", "displayName": "Starts", "directed": true, "color": "#167D75" },
+    { "id": "next", "displayName": "Next", "directed": true, "color": "#167D75" },
+    { "id": "branches_to", "displayName": "Branches to", "directed": true, "color": "#6B5CA5" },
+    { "id": "produces", "displayName": "Produces", "directed": true, "color": "#9A6818" },
+    { "id": "transforms", "displayName": "Transforms", "directed": true, "color": "#9A6818" },
+    { "id": "persists", "displayName": "Persists", "directed": true, "color": "#7A6036" },
+    { "id": "renders", "displayName": "Renders", "directed": true, "color": "#2468A2" },
+    { "id": "governed_by", "displayName": "Governed by", "directed": true, "color": "#8E5B9F" },
+    { "id": "supported_by", "displayName": "Supported by", "directed": true, "color": "#27866B" },
+    { "id": "summarizes", "displayName": "Summarizes", "directed": true, "color": "#6B5CA5" },
+    { "id": "detaches", "displayName": "Detaches", "directed": true, "color": "#B84F4F" },
+    { "id": "requires_evidence", "displayName": "Requires evidence", "directed": true, "color": "#B23A6F" }
+  ]
+}

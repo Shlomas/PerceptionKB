@@ -1,0 +1,2 @@
+export const CHAT_LAYER_COLOR = "#596675";
+export const CHAT_LAYER_COLOR_NUMBER = 0x596675;

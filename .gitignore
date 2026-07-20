@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.DS_Store
+backend/config.json
+workspace/
+.agents/
+.codex/
+.agent/context/codex/*
+!.agent/context/codex/README.md

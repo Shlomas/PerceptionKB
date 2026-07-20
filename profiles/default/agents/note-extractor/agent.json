@@ -1,0 +1,8 @@
+{
+  "id": "note-extractor",
+  "displayName": "Knowledge note extractor",
+  "task": "create_notes_and_connections",
+  "enabled": false,
+  "model": "qwen3.5:4b",
+  "promptFile": "prompt.md"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "conversation-context-importer",
+  "displayName": "Conversation context importer",
+  "description": "Imports archived User/Assistant conversations and uses the selected LLM to extract categorized knowledge entities and typed connections with source provenance.",
+  "task": "import_conversation_context",
+  "enabled": true,
+  "deterministic": false,
+  "acceptedEntityKinds": [],
+  "producedEntityKinds": ["message", "note", "connection"],
+  "requiresSelection": false,
+  "requiresRepository": true,
+  "options": {
+    "pathSuffix": ".agent/context/codex",
+    "inferenceProvider": "local"
+  }
+}

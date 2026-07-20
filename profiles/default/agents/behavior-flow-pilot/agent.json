@@ -1,0 +1,12 @@
+{
+  "id": "behavior-flow-pilot",
+  "displayName": "Behavior flow pilot",
+  "description": "Builds the first end-to-end feature, data-flow, implementation-evidence, and assurance graph from repository code and exported Codex product context.",
+  "task": "analyze_behavioral_flow",
+  "enabled": true,
+  "deterministic": true,
+  "acceptedEntityKinds": [],
+  "producedEntityKinds": ["note", "connection"],
+  "requiresSelection": false,
+  "requiresRepository": true
+}

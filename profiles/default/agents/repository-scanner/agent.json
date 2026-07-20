@@ -1,0 +1,9 @@
+{
+  "id": "repository-scanner",
+  "displayName": "Repository structure scanner",
+  "task": "scan_repository_structure",
+  "enabled": true,
+  "deterministic": true,
+  "acceptedEntityKinds": [],
+  "producedEntityKinds": ["note", "connection"]
+}
